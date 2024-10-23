@@ -1,1 +1,1 @@
-Welcome to the Rin's Fortress wiki!
+# Welcome to the Rin's Fortress wiki!
