@@ -2,4 +2,6 @@
 
 * [Armor](https://github.com/mizuri-n/Rins-Fortress/wiki/Armor)
 
-* Miscellaneous
+* [Treasure]
+
+* [Miscellaneous](https://github.com/mizuri-n/Rins-Fortress/wiki/Miscellaneous)
