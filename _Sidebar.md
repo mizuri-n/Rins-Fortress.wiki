@@ -1,6 +1,6 @@
 **Wiki**
 
-* [Home](<https://github.com/mizuri-n/Rins-Fortress/wiki>)
+* [Home](https://github.com/mizuri-n/Rins-Fortress/wiki)
 
 **Rin's Fortress**
 
