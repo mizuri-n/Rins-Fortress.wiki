@@ -1,6 +1,6 @@
 # Snowman 
 
-![Snowman](https://github.com/user-attachments/assets/dfff3e74-d3d3-4de6-bf7e-719b4aa1ac3c)
+![2024-10-23_14 22 10](https://github.com/user-attachments/assets/8185e1b7-c1e9-43c0-9d9a-bf93ddf71fa8)
 
 The Snowman can become hostile to monsters when a carved pumpkin is placed on his head.
 
