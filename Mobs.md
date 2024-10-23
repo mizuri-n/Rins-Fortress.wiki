@@ -10,3 +10,5 @@ The Snowman can become hostile to monsters when a carved pumpkin is placed on hi
 An Armored Zombie can sometimes spawn with a shield.
 
 They have increased health and knock-back.
+
+Guaranteed to drop 1-2 Iron Ingots on death.
