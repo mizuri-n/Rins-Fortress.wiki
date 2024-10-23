@@ -19,3 +19,4 @@ Shift + Right clicking with a Gold, Steel, or Tearstone Shield allows their main
 ![crafting_recipes](https://github.com/user-attachments/assets/7e4f3bdc-6a88-498c-b961-f3961af02d88)
 
 Any Colored item can be used.
+
