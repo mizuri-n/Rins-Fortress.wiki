@@ -8,3 +8,7 @@
 | Diamond     | 7      | 1536       | 60%     | Heavy | Counter damage after block.                                                   |
 | Steel       | 8      | 4608       | 40%     | Medium | Can spew puffs of flame.                            |
 | Tearstone   | 6      | 512        | 40%     | Medium | Boosts defense when close to death, can be thrown. |
+
+![crafting_recipes](https://github.com/user-attachments/assets/7e4f3bdc-6a88-498c-b961-f3961af02d88)
+
+Shift + Right clicking with a Gold, Steel, or Tearstone Shield allows their main bonus to be used.
