@@ -1,5 +1,6 @@
 # Shield stats
 - All shields have bonus knock-back on hit (BTA replacement for knock-back enchantment)
+
 | Shield Tier | Damage | Durability | Defense | Weight | Bonus                                              |
 |-------------|--------|------------|---------|--------|----------------------------------------------------|
 | Leather     | 3      | 64         | 15%     | Light  | Extra knock-back, rebound effect, dye-able.          |
