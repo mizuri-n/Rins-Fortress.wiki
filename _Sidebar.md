@@ -6,4 +6,4 @@
 
 * [Items](https://github.com/mizuri-n/Rins-Fortress/wiki/Items)
 
-* [Mobs]
+* [Mobs](https://github.com/mizuri-n/Rins-Fortress/wiki/Mobs)
