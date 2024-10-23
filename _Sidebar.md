@@ -4,6 +4,6 @@
 
 **Rin's Fortress**
 
-* [Items]
+* [Items](https://github.com/mizuri-n/Rins-Fortress/wiki/Items)
 
 * [Mobs]
