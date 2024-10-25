@@ -12,4 +12,4 @@ Shapeless Crafting Recipe.
 
 ![Screenshot from 2024-10-23 14-42-12](https://github.com/user-attachments/assets/e01bdf58-5066-45be-a9d8-ca58f41182d1)
 
-Thew Stew heals half a heart every 1.5 seconds/30 ticks and heals a total of 8 hearts.
+The Stew heals half a heart every 1.5 seconds/30 ticks and heals a total of 8 hearts.
