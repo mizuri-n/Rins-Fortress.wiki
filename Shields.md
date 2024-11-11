@@ -22,7 +22,7 @@ Any Colored item can be used.
 
 **Stone Shields retaliate damage to attackers and spawns a pebble**
 
-**Gold Shields can parry projectiles and increase their damage**
+**Gold Shields can parry projectiles and increase projectile damage**
 
 **Diamond Shields increase their damage and knock-back after blocking an attack**
 
