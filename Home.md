@@ -1,3 +1,3 @@
 # Welcome to the Rin's Fortress wiki!
 
-![The various shields](https://github.com/user-attachments/assets/35df8d65-df5e-49e9-b16b-550c0facdaf9)
+![Gj31pxaa0AAEpjm](https://github.com/user-attachments/assets/a3fc872c-4493-4d46-bdcd-b4bb39e748b9)
