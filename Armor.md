@@ -1,7 +1,7 @@
 # Leather Armor
+![Screenshot from 2025-06-18 22-38-17](https://github.com/user-attachments/assets/089c8b3a-a8e4-42d6-b706-79f5e7d25dff)
 
 
-![Screenshot from 2024-09-27 19-49-09](https://github.com/user-attachments/assets/f6bef430-0cd1-41fd-87c7-6e334407e337)
 
 Leather Armor can be dyed and lowers the aggro range of mobs when worn.
 
